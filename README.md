@@ -7,15 +7,11 @@ SMS spam and ham classification using text preprocessing, bag-of-words features 
 - Developed an SMS spam classification pipeline using bag-of-words features and scikit-learn.
 - Implemented text preprocessing, classification and model serialization.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 SMS text → preprocessing → vectorization → classifier → spam / ham
 ```
-
-## Advantages and trade-offs
-
-Evaluate precision, recall and false positives on held-out data.
 
 ## Repository structure
 
