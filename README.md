@@ -18,7 +18,7 @@ SMS text → preprocessing → vectorization → classifier → spam / ham
 
 A classical NLP pipeline is inexpensive, explainable at the feature level and does not require an LLM.
 
-Evaluate precision, recall and false positives on a held-out dataset. No independently verified scores or automated suite are claimed.
+Evaluate precision, recall and false positives on a held-out dataset.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ Evaluate precision, recall and false positives on a held-out dataset. No indepen
 ## Installation and usage
 
 Use Jupyter and a compatible scikit-learn environment. Inspect the script and notebook before execution; retrain instead of loading untrusted serialized artifacts.
-
-## Testing and benchmarks
-
-Evaluate precision, recall and false positives on a held-out dataset. No independently verified scores or automated suite are claimed.
-
-## License
-
-No explicit license file was identified in the repository root.
